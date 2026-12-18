@@ -1,0 +1,62 @@
+{
+  "application": "an-ai-expense-management",
+  "generatedBy": "RepoForge AI",
+  "version": "1.0.0",
+  "table": "expenses",
+  "columns": [
+    {
+      "name": "id",
+      "type": "uuid",
+      "primaryKey": true
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "metric",
+      "type": "number",
+      "default": 0
+    },
+    {
+      "name": "category",
+      "type": "enum",
+      "values": [
+        "Infrastructure",
+        "Software",
+        "Travel",
+        "Operations",
+        "Marketing"
+      ]
+    },
+    {
+      "name": "status",
+      "type": "enum",
+      "values": [
+        "Recorded",
+        "Approved",
+        "Reimbursed",
+        "Flagged"
+      ]
+    },
+    {
+      "name": "tags",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "notes",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "createdAt",
+      "type": "iso8601"
+    },
+    {
+      "name": "updatedAt",
+      "type": "iso8601"
+    }
+  ]
+}
