@@ -6,7 +6,7 @@
 
 | Application | Description | Tech Stack | Created | Updated | Build | Tests | Deployment | Commit | Bugs |
 |---|---|---|---|---|---|---|---|---|---|
-| [`ai-resume-architect`](./applications/ai-resume-architect/) | Build an AI resume builder and ATS job readiness scoring application | Node.js, REST API, HTML5/ESM, JSON DB | 2026-12-19 | 2026-12-19 | Passing | Passed (1 suite) | Awaiting Config | — | 0 open |
+| [`ai-resume-architect`](./applications/ai-resume-architect/) | Build an AI resume builder and ATS job readiness scoring application | Node.js, REST API, HTML5/ESM, JSON DB | 2026-12-19 | 2026-12-19 | Passing | Passed (1 suite) | Local Preview | `1d6827b` | 0 open |
 | [`expense-pulse-manager`](./applications/expense-pulse-manager/) | Build an AI expense management web application with anomaly detection and budget category analytics | Node.js, REST API, HTML5/ESM, JSON DB | 2026-12-18 | 2026-12-18 | Passing | Passed (1 suite) | Awaiting Config | — | 0 open |
 | [`ai-job-portal`](./applications/ai-job-portal/) | Build an AI-powered job portal with skill matching, candidate shortlisting, and compensation analytics | Node.js, REST API, HTML5/ESM, JSON DB | 2026-12-18 | 2026-12-18 | Passing | Passed (1 suite) | Awaiting Config | — | 0 open |
 | [`an-ai-expense-management`](./applications/an-ai-expense-management/) | Build an AI-powered expense management application | Node.js, REST API, HTML5/ESM, JSON DB | 2026-12-18 | 2026-12-18 | Passing | Passed (1 suite) | Local Preview | `a92476d` | 0 open |
