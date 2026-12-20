@@ -82,7 +82,7 @@ export function createApp({ dataFile = path.resolve(__dirname, "../data/db.json"
 
       const rel = pathname === "/" ? "index.html" : pathname.replace(/^\/+/, "");
       const target = path.resolve(frontendDir, rel);
-      if (!target.startsWith(frontendDir) || !fs.existsSync(target) || fs.statSync(target).isDirectory()) {
+      if ((target !== frontendDir && !target.startsWith(frontendDir + path.sep)) || !fs.existsSync(target) || fs.statSync(target).isDirectory()) {
         const fallback = path.join(frontendDir, "index.html");
         if (fs.existsSync(fallback)) {
           res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" });

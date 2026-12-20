@@ -55,6 +55,15 @@ test("ai-resume-architect full-stack API, persistence, filtering, status update,
   const patched = await patchRes.json();
   assert.equal(patched.item.status, "Closed");
 
+  for (const badPatch of [{ title: "" }, { title: "   " }, { metric: -1 }, { metric: "not-a-number" }]) {
+    const badPatchRes = await fetch(`${baseUrl}/api/listings/${created.item.id}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(badPatch),
+    });
+    assert.equal(badPatchRes.status, 400, `PATCH ${JSON.stringify(badPatch)} must be rejected`);
+  }
+
   const insRes = await fetch(`${baseUrl}/api/insights`);
   const insights = await insRes.json();
   assert.ok(insights.totalCount >= 1);

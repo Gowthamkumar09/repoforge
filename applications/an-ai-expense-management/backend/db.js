@@ -115,6 +115,18 @@ export class AppDatabase {
   }
 
   update(id, patch) {
+    if (!patch || typeof patch !== "object") {
+      throw new Error("patch is required");
+    }
+    if (patch.title !== undefined && !String(patch.title || "").trim()) {
+      throw new Error("title is required");
+    }
+    if (patch.metric !== undefined) {
+      const num = Number(patch.metric);
+      if (!Number.isFinite(num) || num < 0) {
+        throw new Error("metric must be a non-negative number");
+      }
+    }
     const db = this.#read();
     const idx = db.items.findIndex((x) => x.id === id);
     if (idx < 0) return null;
