@@ -6,6 +6,7 @@
 
 | Application | Description | Tech Stack | Created | Updated | Build | Tests | Deployment | Commit | Bugs |
 |---|---|---|---|---|---|---|---|---|---|
+| [`webhook-trace-inspector`](./applications/webhook-trace-inspector/) | Build a developer tool for tracing API endpoints, response latency, and incident alerts | Node.js, REST API, HTML5/ESM, JSON DB | 2026-12-20 | 2026-12-20 | Passing | Passed (1 suite) | Awaiting Config | — | 0 open |
 | [`sprint-flow-kanban`](./applications/sprint-flow-kanban/) | Build a productivity task and sprint management web app with story-point analytics | Node.js, REST API, HTML5/ESM, JSON DB | 2026-12-19 | 2026-12-19 | Passing | Passed (1 suite) | Awaiting Config | — | 0 open |
 | [`ai-resume-architect`](./applications/ai-resume-architect/) | Build an AI resume builder and ATS job readiness scoring application | Node.js, REST API, HTML5/ESM, JSON DB | 2026-12-19 | 2026-12-19 | Passing | Passed (1 suite) | Local Preview | `1d6827b` | 0 open |
 | [`expense-pulse-manager`](./applications/expense-pulse-manager/) | Build an AI expense management web application with anomaly detection and budget category analytics | Node.js, REST API, HTML5/ESM, JSON DB | 2026-12-18 | 2026-12-18 | Passing | Passed (1 suite) | Awaiting Config | — | 0 open |
