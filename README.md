@@ -1,3 +1,6 @@
+> ✅ **Current version — the daily app builder.** RepoForge is my 12-agent autonomous system that researches and builds one small web app daily; apps it publishes are labelled `repoforge-generated`.
+> Separate system: [VYNTRIX](https://github.com/Gowthamkumar09/VYNTRIX) is my 25-agent autonomous software-engineering system — a different builder, not a newer version of this one.
+
 # RepoForge AI — Central Autonomous Application Portfolio
 
 > **Created by RepoForge AI** — Autonomous 12-agent software engineering platform that daily researches, architects, develops, tests, debugs, documents, and deploys full-stack web applications.
