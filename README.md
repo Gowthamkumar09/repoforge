@@ -1,3 +1,5 @@
+> ⏸ **Paused 2026-12-22 — daily app creation stopped by owner to avoid repo spam; [VYNTRIX](https://github.com/Gowthamkumar09/VYNTRIX) is the single builder now.** RepoForge stays as a finished project and catalogue; no new daily apps will be created or published from here.
+>
 > ✅ **Current version — the daily app builder.** RepoForge is my 12-agent autonomous system that researches and builds one small web app daily; apps it publishes are labelled `repoforge-generated`.
 > Separate system: [VYNTRIX](https://github.com/Gowthamkumar09/VYNTRIX) is my 25-agent autonomous software-engineering system — a different builder, not a newer version of this one.
 

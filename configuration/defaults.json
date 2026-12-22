@@ -1,4 +1,7 @@
 {
   "centralRepo": "Gowthamkumar09/repoforge",
-  "autonomousPublish": true
+  "autonomousPublish": false,
+  "paused": true,
+  "pausedReason": "Daily app creation stopped by owner 2026-12-22 to avoid repo spam; VYNTRIX is the single builder now.",
+  "pausedDate": "2026-12-22"
 }
