@@ -7,6 +7,8 @@
 
 ## Application Catalogue
 
+> **Duplicate rule:** before creating a new app, run `node automation/dedupe-check.mjs <slug> --github Gowthamkumar09` — a close match to an existing/archived app is skipped, not copied. See [`docs/DEDUPE-RULE.md`](./docs/DEDUPE-RULE.md).
+
 Only applications whose directories exist in this repository are listed as present. Entries marked **Not synced** were claimed by earlier catalogue/report updates, but their application directories were never published here, so no build or test result is claimed for them. See [`reports/bug-reports/2026-12-20-catalogue-sync-failure.md`](./reports/bug-reports/2026-12-20-catalogue-sync-failure.md).
 
 | Application | Description | Tech Stack | Created | Updated | Build | Tests | Deployment | Commit | Bugs |
